@@ -1,6 +1,6 @@
 dependencies:
 - name: chaos-mesh
   repository: https://charts.chaos-mesh.org
-  version: 2.8.1
-digest: sha256:f7cae749ebe77fc49a718a2e0d03c59d36bcb474bcc8149eb2864ad9a315336b
-generated: "2026-01-22T00:15:31.184773+02:00"
+  version: 2.8.10
+digest: sha256:0908af4b029cf889a68067dc49ef6c4d5a2e9854fb068b4679eba57e7db469c4
+generated: "2026-12-15T18:05:42.713906839Z"

@@ -1,6 +1,6 @@
 dependencies:
 - name: scylla-operator
   repository: https://scylla-operator-charts.storage.googleapis.com/stable
-  version: v1.20.2
-digest: sha256:ae0783679bfddd07722f22ecf878867eee47ab188f9d2a33fc4a3572e7e880b4
-generated: "2026-04-03T16:15:21.969224484Z"
+  version: v1.24.0
+digest: sha256:e5317e82d8e2ad97d3f24819c5bb15977cec6fea65b636c9b80792168e606f13
+generated: "2026-12-17T18:46:59.213900539Z"

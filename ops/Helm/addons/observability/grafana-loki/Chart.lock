@@ -1,9 +1,9 @@
 dependencies:
 - name: loki
   repository: https://grafana.github.io/helm-charts
-  version: 7.0.0
+  version: 7.8.0
 - name: promtail
   repository: https://grafana.github.io/helm-charts
   version: 6.17.1
-digest: sha256:509fb62096c815d3e3d17ef7a14e98485c2dda783145c8e928fd9b52abc88361
-generated: "2026-04-29T02:40:38.95265188Z"
+digest: sha256:9aa761dbbdbd83762e5479842d7647c9ce2eccc12d127ef966d6c03fefc7c7f0
+generated: "2026-12-24T04:26:33.82011152Z"

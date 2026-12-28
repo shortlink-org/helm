@@ -1,6 +1,6 @@
 dependencies:
 - name: kubeshark
   repository: https://helm.kubeshark.com
-  version: 53.2.3
-digest: sha256:43a70ea6c00dae4af6b80e9a76628a73f4ab05bf1be37ce2b47f7a75c85e883f
-generated: "2026-04-29T02:32:10.327412219Z"
+  version: 53.7.0
+digest: sha256:61dc77f92f3b0500a1db506c37bfc68f74cdec5a0983c3514ac2eb6e6e894ff3
+generated: "2026-12-28T00:43:55.940795787Z"
